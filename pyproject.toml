@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "primer3plus-core"
+version = "0.1.0"
+description = "Headless Primer3Plus logic — Boulder-IO parsing, subprocess runners, no Flask dependency"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.9"
+authors = [
+    {name = "Andreas Untergasser"},
+]
+# No runtime dependencies — stdlib only
+
+[project.urls]
+Homepage = "https://github.com/primer3-org/primer3plus-core"
+Repository = "https://github.com/primer3-org/primer3plus-core"
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "build", "twine"]
+
+[tool.setuptools.packages.find]
+include = ["primer3plus_core*"]
+
+[tool.setuptools.package-data]
+primer3plus_core = [
+    "settings_files/*.json",
+    "settings_files/*.txt",
+    "mispriming_lib/*.txt",
+]

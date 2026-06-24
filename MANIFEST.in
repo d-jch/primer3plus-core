@@ -1,0 +1,2 @@
+recursive-include primer3plus_core/settings_files *.json *.txt
+recursive-include primer3plus_core/mispriming_lib *.txt
